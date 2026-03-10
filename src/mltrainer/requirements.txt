@@ -1,7 +1,0 @@
-mlflow
-scikit-learn
-hyperopt
-uvicorn
-fastapi
-pandas
-numpy
